@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RenewConnect – Renewable Energy & Sustainable Community Portal</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="#" class="brand" data-target="home">
+      <span class="brand-badge">🌱</span>
+      <span>RenewConnect</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><button class="nav-btn active" data-target="home">Home</button></li>
+      <li><button class="nav-btn" data-target="knowledge">Knowledge Centre</button></li>
+      <li><button class="nav-btn" data-target="solutions">Solutions Guide</button></li>
+      <li><button class="nav-btn" data-target="tools">Energy Tools</button></li>
+      <li><button class="nav-btn" data-target="practices">Practices</button></li>
+      <li><button class="nav-btn" data-target="schemes">Schemes & Links</button></li>
+      <li><button class="nav-btn" data-target="community">Community</button></li>
+      <li><button class="nav-btn" data-target="dashboard">Dashboard & Feedback</button></li>
+    </ul>
+  </header>
+
+  <main class="container">
+
+    <!-- HOME SECTION -->
+    <section id="home" class="module-section active">
+      <div class="hero">
+        <div>
+          <span class="hero-tag">India & Karnataka Community Sustainability Portal</span>
+          <h1>Learn, Evaluate & Adopt Clean Renewable Energy</h1>
+          <p>RenewConnect brings together beginner-friendly renewable energy education, practical deployment guides, transparent calculators, and verified Indian & Karnataka government resources in one accessible platform.</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" data-target="knowledge">Start Learning</button>
+            <button class="btn btn-outline" data-target="tools">Try Solar & Saving Calculators</button>
+          </div>
+        </div>
+        <div style="text-align:center;">
+          <svg width="280" height="220" viewBox="0 0 280 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="280" height="220" rx="16" fill="#f0fdf4"/>
+            <circle cx="220" cy="52" r="24" fill="#facc15"/>
+            <path d="M40 175 Q140 145 240 175 L240 195 L40 195 Z" fill="#15803d"/>
+            <rect x="75" y="105" width="90" height="65" rx="4" fill="#ffffff" stroke="#14532d" stroke-width="3"/>
+            <polygon points="65,105 120,65 175,105" fill="#166534"/>
+            <polygon points="92,98 118,78 144,98" fill="#0ea5e9" stroke="#e0f2fe" stroke-width="1.5"/>
+            <rect x="110" y="135" width="20" height="35" fill="#dcfce7" stroke="#14532d" stroke-width="2"/>
+            <line x1="210" y1="168" x2="210" y2="95" stroke="#14532d" stroke-width="4" stroke-linecap="round"/>
+            <path d="M210 95 L195 72 L207 90 Z" fill="#0ea5e9"/>
+            <path d="M210 95 L235 98 L214 97 Z" fill="#0ea5e9"/>
+            <path d="M210 95 L196 116 L208 98 Z" fill="#0ea5e9"/>
+            <circle cx="210" cy="95" r="3.5" fill="#14532d"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="grid-4">
+        <div class="card">
+          <span class="badge">01 • LEARN</span>
+          <h3 style="margin-top:0.5rem;">Knowledge Centre</h3>
+          <p style="font-size:0.92rem; color:var(--text-muted); margin-bottom:0.8rem;">Understand Solar, Wind, Hydro, Biomass, Geothermal, and Hybrid technologies with real Indian examples.</p>
+          <button class="btn btn-outline btn-sm" data-target="knowledge">Explore Technologies →</button>
+        </div>
+        <div class="card">
+          <span class="badge">02 • EXPLORE</span>
+          <h3 style="margin-top:0.5rem;">Solutions Guide</h3>
+          <p style="font-size:0.92rem; color:var(--text-muted); margin-bottom:0.8rem;">Practical guidance tailored for households, campuses, small businesses, and community bodies.</p>
+          <button class="btn btn-outline btn-sm" data-target="solutions">View Solutions →</button>
+        </div>
+        <div class="card">
+          <span class="badge">03 • EVALUATE</span>
+          <h3 style="margin-top:0.5rem;">Interactive Tools</h3>
+          <p style="font-size:0.92rem; color:var(--text-muted); margin-bottom:0.8rem;">Estimate rooftop solar capacity, household electricity savings, and compare renewable options.</p>
+          <button class="btn btn-outline btn-sm" data-target="tools">Launch Tools →</button>
+        </div>
+        <div class="card">
+          <span class="badge">04 • ADOPT</span>
+          <h3 style="margin-top:0.5rem;">Practices & Schemes</h3>
+          <p style="font-size:0.92rem; color:var(--text-muted); margin-bottom:0.8rem;">Daily energy conservation steps, official MNRE & KREDL portals, and community campaigns.</p>
+          <button class="btn btn-outline btn-sm" data-target="schemes">Browse Directory →</button>
+        </div>
+      </div>
+
+      <div class="alert alert-info">
+        <strong>Educational & Decision-Support Scope:</strong> RenewConnect provides structured information and indicative engineering estimates to support informed community decisions. It does not perform physical installations, guarantee savings or subsidy approval, or replace certified site inspections.
+      </div>
+    </section>
+
+    <!-- MODULE 1: KNOWLEDGE CENTRE -->
+    <section id="knowledge" class="module-section">
+      <div class="section-header">
+        <h2>Module 1: Renewable Energy Knowledge Centre</h2>
+        <p>Click any technology card to explore how it works, types, applications, advantages, limitations, and real-world Indian examples.</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="pill-group" id="knowledgeFilters">
+          <button class="pill active" data-cat="ALL">All Technologies</button>
+          <button class="pill" data-cat="solar">Solar</button>
+          <button class="pill" data-cat="wind">Wind</button>
+          <button class="pill" data-cat="hydro">Hydropower</button>
+          <button class="pill" data-cat="biomass">Biomass & Biogas</button>
+          <button class="pill" data-cat="geothermal">Geothermal</button>
+          <button class="pill" data-cat="hybrid">Hybrid Systems</button>
+        </div>
+        <input type="text" id="knowledgeSearch" class="search-input" placeholder="Search technologies or uses..." />
+      </div>
+
+      <div class="grid-3" id="knowledgeGrid"></div>
+    </section>
+
+    <!-- MODULE 2: SOLUTIONS GUIDE -->
+    <section id="solutions" class="module-section">
+      <div class="section-header">
+        <h2>Module 2: Renewable Energy Solutions Guide</h2>
+        <p>Filter practical renewable energy applications by user category to inspect installation requirements, benefits, limitations, and indicative costs.</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="pill-group" id="solutionFilters">
+          <button class="pill active" data-aud="ALL">All Categories</button>
+          <button class="pill" data-aud="Households">Households</button>
+          <button class="pill" data-aud="Educational Institutions">Educational Institutions</button>
+          <button class="pill" data-aud="Small Businesses">Small Businesses</button>
+          <button class="pill" data-aud="Community Organisations">Community Organisations</button>
+        </div>
+      </div>
+
+      <div class="grid-3" id="solutionsGrid"></div>
+    </section>
+
+    <!-- MODULE 3: INTERACTIVE ENERGY TOOLS -->
+    <section id="tools" class="module-section">
+      <div class="section-header">
+        <h2>Module 3: Interactive Energy Tools</h2>
+        <p>Use these three interactive decision-support tools to estimate solar sizing, household efficiency savings, and compare renewable technologies.</p>
+      </div>
+
+      <div id="participationSummary" style="margin:0 0 1rem;"></div>
+
+      <div class="grid-2" style="margin-bottom:2rem;">
+        <div class="card">
+          <span class="badge">Tool 3A</span>
+          <h3 style="margin-top:0.4rem;">Rooftop Solar Estimator</h3>
+          <form id="solarForm">
+            <div class="form-group">
+              <label for="solarUnits">Monthly Electricity Consumption (kWh / Units)</label>
+              <input type="number" id="solarUnits" class="form-control" value="300" min="10" max="50000" required />
+            </div>
+            <div class="form-group">
+              <label for="solarArea">Available Shadow-Free Rooftop Area (sq.ft)</label>
+              <input type="number" id="solarArea" class="form-control" value="350" min="50" max="100000" required />
+            </div>
+            <div class="form-group">
+              <label for="solarLocation">Location / Region</label>
+              <select id="solarLocation" class="form-control">
+                <option value="Karnataka (Bengaluru / Tumakuru)">Karnataka (Bengaluru / Tumakuru)</option>
+                <option value="North Karnataka (Kalaburagi / Bidar / Hubballi)">North Karnataka (Kalaburagi / Bidar / Hubballi)</option>
+                <option value="Coastal Karnataka (Mangaluru / Udupi)">Coastal Karnataka (Mangaluru / Udupi)</option>
+                <option value="Rajasthan / Gujarat">Rajasthan / Gujarat</option>
+                <option value="Maharashtra / Telangana">Maharashtra / Telangana</option>
+                <option value="Other Indian Region">Other Indian Region</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="solarTariff">Average Electricity Tariff (₹ per kWh)</label>
+              <input type="number" id="solarTariff" class="form-control" value="7.5" step="0.5" min="1" max="30" required />
+            </div>
+            <button type="submit" class="btn btn-primary">Calculate Solar Estimate</button>
+          </form>
+          <div id="solarResult"></div>
+          <div style="margin-top:1rem;"><canvas id="solarChart" height="150"></canvas></div>
+        </div>
+
+        <div class="card">
+          <span class="badge">Tool 3B</span>
+          <h3 style="margin-top:0.4rem;">Household & Office Energy Saving Estimator</h3>
+          <form id="savingForm">
+            <div class="form-group">
+              <label for="saveUnits">Current Monthly Usage (kWh / Units)</label>
+              <input type="number" id="saveUnits" class="form-control" value="350" min="10" max="50000" required />
+            </div>
+            <div class="form-group">
+              <label for="saveTariff">Electricity Tariff (₹ per kWh)</label>
+              <input type="number" id="saveTariff" class="form-control" value="7.5" step="0.5" min="1" max="30" required />
+            </div>
+            <div class="form-group">
+              <label>Select Energy-Saving Improvements:</label>
+              <label class="checkbox-item"><input type="checkbox" id="chkLed" checked /> Upgrade to 100% LED Lighting (~12%)</label>
+              <label class="checkbox-item"><input type="checkbox" id="chkBldc" checked /> Switch to BLDC Ceiling Fans (~10%)</label>
+              <label class="checkbox-item"><input type="checkbox" id="chkSwh" /> Install Solar Water Heater (up to 18%)</label>
+              <label class="checkbox-item"><input type="checkbox" id="chkStandby" /> Eliminate Standby Power Loads (~6%)</label>
+              <label class="checkbox-item"><input type="checkbox" id="chkAc" /> 5-Star Inverter AC at 24°C Setpoint (~14%)</label>
+            </div>
+            <button type="submit" class="btn btn-primary">Estimate Potential Savings</button>
+          </form>
+          <div id="savingResult"></div>
+          <div style="margin-top:1rem;"><canvas id="savingChart" height="150"></canvas></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <span class="badge">Tool 3C</span>
+        <h3 style="margin-top:0.4rem; margin-bottom:0.8rem;">Renewable Energy Technology Comparison Matrix</h3>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Technology</th>
+                <th>Typical Scale</th>
+                <th>Key Applications</th>
+                <th>Advantages</th>
+                <th>Limitations</th>
+                <th>Community Suitability</th>
+              </tr>
+            </thead>
+            <tbody id="comparisonBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODULE 4: SUSTAINABLE ENERGY PRACTICES -->
+    <section id="practices" class="module-section">
+      <div class="section-header">
+        <h2>Module 4: Sustainable Energy Practices</h2>
+        <p>Actionable conservation habits for homes, schools, and local shops—structured by What to Do, Why It Matters, and How to Implement.</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="pill-group" id="practiceFilters">
+          <button class="pill active" data-pcat="ALL">All Practices</button>
+          <button class="pill" data-pcat="Households">Households</button>
+          <button class="pill" data-pcat="Lighting & Ventilation">Lighting & Ventilation</button>
+          <button class="pill" data-pcat="Schools & Businesses">Schools & Businesses</button>
+        </div>
+      </div>
+
+      <div class="grid-3" id="practicesGrid"></div>
+    </section>
+
+    <!-- MODULE 5: GOVERNMENT SCHEMES & RESOURCE DIRECTORY -->
+    <section id="schemes" class="module-section">
+      <div class="section-header">
+        <h2>Module 5: Government Schemes & Official Resource Directory</h2>
+        <p>Verified links to official Indian Government (MNRE, BEE) and Karnataka State (KREDL, BESCOM) portals. Always check official portals for current subsidy slabs and eligibility criteria.</p>
+      </div>
+
+      <div class="grid-3" id="directoryGrid"></div>
+    </section>
+
+    <!-- MODULE 6: COMMUNITY AWARENESS & PARTICIPATION -->
+    <section id="community" class="module-section">
+      <div class="section-header">
+        <h2>Module 6: Community Awareness & Participation</h2>
+        <p>Join local sustainability challenges, explore community success stories, or share your own renewable energy experience.</p>
+      </div>
+
+      <h3 style="margin-bottom:0.9rem; color:var(--primary-dark);">Active Awareness Campaigns & Challenges</h3>
+      <div class="grid-3" id="campaignsGrid" style="margin-bottom:2rem;"></div>
+
+      <div class="grid-2">
+        <div>
+          <h3 style="margin-bottom:0.9rem; color:var(--primary-dark);">Community Success Stories & Ideas</h3>
+          <div id="communityPostsList"></div>
+        </div>
+
+        <div class="card">
+          <h3>Share a Success Story or Community Suggestion</h3>
+          <form id="communityForm">
+            <div class="form-group">
+              <label for="commName">Your Name / Organization</label>
+              <input type="text" id="commName" class="form-control" placeholder="e.g., Ananya Rao / Green Club" required />
+            </div>
+            <div class="form-group">
+              <label for="commRole">Category / Role</label>
+              <select id="commRole" class="form-control">
+                <option value="Homeowner">Homeowner / Citizen</option>
+                <option value="Student">College / School Student</option>
+                <option value="Educational Institution">Educational Institution</option>
+                <option value="Small Business">Small Business Owner</option>
+                <option value="Community Group">Community Organisation</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="commType">Submission Type</label>
+              <select id="commType" class="form-control">
+                <option value="Success Story">Success Story</option>
+                <option value="Community Suggestion">Community Suggestion</option>
+                <option value="Awareness Event">Awareness Event Idea</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="commTitle">Title</label>
+              <input type="text" id="commTitle" class="form-control" placeholder="e.g., Solar Street Lights in Our Layout" required />
+            </div>
+            <div class="form-group">
+              <label for="commDesc">Description</label>
+              <textarea id="commDesc" class="form-control" rows="4" placeholder="Share outcomes, tips, or suggestions..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Post to Community Board</button>
+          </form>
+          <div id="commMsg"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODULE 7: USER DASHBOARD & FEEDBACK -->
+    <section id="dashboard" class="module-section">
+      <div class="section-header">
+        <h2>Module 7: User Dashboard & Portal Feedback</h2>
+        <p>Track your recently viewed topics, calculator sessions, adopted practices, saved resources, and submit portal feedback.</p>
+      </div>
+
+      <div class="card" style="margin-bottom:1.5rem; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem;">
+        <div>
+          <strong>Active Learner Profile:</strong>
+          <span style="color:var(--text-muted); font-size:0.9rem;">Personalize your dashboard activity log</span>
+        </div>
+        <div style="display:flex; gap:0.5rem;">
+          <input type="text" id="profileNameInput" class="search-input" placeholder="Enter your name" />
+          <button class="btn btn-primary btn-sm" onclick="updateProfileName()">Switch Profile</button>
+        </div>
+      </div>
+
+      <div class="grid-4">
+        <div class="card">
+          <span class="badge">Activity Log</span>
+          <h2 id="statViewed" style="font-size:2rem; color:var(--primary); margin-top:0.3rem;">0</h2>
+          <p style="font-size:0.9rem; color:var(--text-muted);">Tracked Learning & Tool Actions</p>
+        </div>
+        <div class="card">
+          <span class="badge">Bookmarks</span>
+          <h2 id="statSaved" style="font-size:2rem; color:var(--primary); margin-top:0.3rem;">0</h2>
+          <p style="font-size:0.9rem; color:var(--text-muted);">Saved Guides & Schemes</p>
+        </div>
+        <div class="card">
+          <span class="badge">Community</span>
+          <h2 id="statCommunity" style="font-size:2rem; color:var(--primary); margin-top:0.3rem;">0</h2>
+          <p style="font-size:0.9rem; color:var(--text-muted);">Community Stories & Ideas</p>
+        </div>
+        <div class="card">
+          <span class="badge">Feedback</span>
+          <h2 id="statFeedback" style="font-size:2rem; color:var(--primary); margin-top:0.3rem;">0</h2>
+          <p style="font-size:0.9rem; color:var(--text-muted);">Total Portal Feedback Entries</p>
+        </div>
+      </div>
+
+      <div class="grid-2" style="margin-bottom:2rem;">
+        <div class="card">
+          <h3>Recent Activities & Completed Actions</h3>
+          <div id="recentActivityList" style="margin-top:0.75rem;"></div>
+        </div>
+        <div class="card">
+          <h3>Saved Resources & Schemes</h3>
+          <div id="savedResourcesList" style="margin-top:0.75rem;"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Submit Portal Feedback (Stored in SQLite Database)</h3>
+        <form id="feedbackForm">
+          <div class="grid-2">
+            <div class="form-group">
+              <label for="fbName">Full Name</label>
+              <input type="text" id="fbName" class="form-control" required />
+            </div>
+            <div class="form-group">
+              <label for="fbEmail">Email Address</label>
+              <input type="email" id="fbEmail" class="form-control" required />
+            </div>
+          </div>
+          <div class="grid-2">
+            <div class="form-group">
+              <label for="fbCategory">Feedback Category</label>
+              <select id="fbCategory" class="form-control">
+                <option value="General Usability">General Usability & Design</option>
+                <option value="Knowledge Centre">Knowledge Centre Content</option>
+                <option value="Energy Calculators">Solar & Saving Calculators</option>
+                <option value="Government Schemes">Government Schemes Directory</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="fbRating">Rating (1 to 5)</label>
+              <select id="fbRating" class="form-control">
+                <option value="5">5 – Excellent</option>
+                <option value="4">4 – Very Good</option>
+                <option value="3">3 – Good</option>
+                <option value="2">2 – Needs Improvement</option>
+                <option value="1">1 – Poor</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="fbMessage">Your Feedback / Suggestions</label>
+            <textarea id="fbMessage" class="form-control" rows="3" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Submit Feedback</button>
+        </form>
+        <div id="fbMsg"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <div class="modal-backdrop" id="topicModal" onclick="if(event.target===this) closeModal()">
+    <div class="modal-box" id="modalContent"></div>
+  </div>
+
+  <footer>
+    <p><strong>RenewConnect</strong> – Renewable Energy and Sustainable Community Portal | Educational & Decision-Support Platform (India & Karnataka Focus)</p>
+  </footer>
+
+  <script src="/js/data.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>
